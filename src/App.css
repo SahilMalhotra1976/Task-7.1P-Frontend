@@ -1,0 +1,76 @@
+:root {
+  --bg-color: #3f3f3f;
+  --header-bg: #162447;
+  --accent-color: #3fa7e4;
+  --text-color: #f0f0f0;
+  --font-base: 1.2rem;
+  --logo-size: 12rem;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.app-header {
+  background: var(--header-bg);
+  padding: 3rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: var(--logo-size);
+  height: var(--logo-size);
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  transition: transform 0.6s ease-in-out;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo {
+    animation: rotateLogo 15s linear infinite;
+  }
+}
+
+a.link {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+a.link:hover {
+  color: #ff6f91;
+  text-shadow: 0 0 5px rgba(255, 111, 145, 0.7);
+  transform: scale(1.05);
+}
+
+@keyframes rotateLogo {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
